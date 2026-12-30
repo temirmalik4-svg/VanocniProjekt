@@ -1,0 +1,34 @@
+{
+  "nazev": "VO2 individualni dostupnost",
+  "dny": ["pondeli", "utery", "streda", "ctvrtek", "patek", "sobota", "nedele"],
+  "smeny": [
+    {"nazev": "denni", "potreba": 1},
+    {"nazev": "nocni", "potreba": 1}
+  ],
+  "lekari": [
+    {"jmeno": "Adam", "kvalifikace": [], "nedostupne_dny": ["pondeli", "streda"], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Barbora", "kvalifikace": [], "nedostupne_dny": ["sobota", "nedele"], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Cyril", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": ["nocni"], "max_smen": null},
+    {"jmeno": "David", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Eva", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": [], "max_smen": 2}
+  ],
+  "pravidla": {
+    "max_smen_na_den": 1,
+    "po_nocni_ne_dalsi_denni": true,
+    "denni_smena": "denni",
+    "nocni_smena": "nocni",
+    "min_kvalifikace": [],
+    "nesmi_spolu": [],
+    "jen_spolu_s": [],
+    "ne_dve_stejne_po_sobe": [],
+    "musi_mit_jednu_z": [
+      {
+        "lekar": "David",
+        "moznosti": [
+          {"den": "pondeli", "smena": "denni"},
+          {"den": "utery", "smena": "nocni"}
+        ]
+      }
+    ]
+  }
+}

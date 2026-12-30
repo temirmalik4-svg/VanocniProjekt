@@ -1,0 +1,8 @@
+{
+  "konfigurace": "config/vo1.json",
+  "databaze": "data/smeny.db",
+  "rezim": "BEZ_OMEZENI",
+  "limit_n": 10,
+  "timeout_s": 30,
+  "pocet_procesu": 2
+}

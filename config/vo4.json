@@ -1,0 +1,39 @@
+{
+  "nazev": "VO4 delsi obdobi",
+  "dny": [
+    "tyden1_po", "tyden1_ut", "tyden1_st", "tyden1_ct", "tyden1_pa", "tyden1_so", "tyden1_ne",
+    "tyden2_po", "tyden2_ut", "tyden2_st", "tyden2_ct", "tyden2_pa", "tyden2_so", "tyden2_ne",
+    "tyden3_po", "tyden3_ut", "tyden3_st", "tyden3_ct", "tyden3_pa", "tyden3_so", "tyden3_ne",
+    "tyden4_po", "tyden4_ut", "tyden4_st", "tyden4_ct", "tyden4_pa", "tyden4_so", "tyden4_ne"
+  ],
+  "smeny": [
+    {"nazev": "denni", "potreba": 3},
+    {"nazev": "nocni", "potreba": 2}
+  ],
+  "vyjimky_potreby": [
+    {"dny": ["tyden1_so", "tyden1_ne", "tyden2_so", "tyden2_ne", "tyden3_so", "tyden3_ne", "tyden4_so", "tyden4_ne"], "smena": "denni", "potreba": 2}
+  ],
+  "lekari": [
+    {"jmeno": "Adam", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Barbora", "kvalifikace": [], "nedostupne_dny": ["tyden1_po", "tyden1_ut", "tyden1_st", "tyden1_ct", "tyden1_pa", "tyden1_so", "tyden1_ne", "tyden2_po", "tyden2_ut", "tyden2_st", "tyden2_ct", "tyden2_pa", "tyden2_so", "tyden2_ne", "tyden3_po", "tyden3_ut", "tyden3_st", "tyden3_ct", "tyden3_pa", "tyden3_so", "tyden3_ne", "tyden4_ut", "tyden4_st", "tyden4_ct", "tyden4_pa", "tyden4_so", "tyden4_ne"], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Cyril", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": [], "max_smen": 4},
+    {"jmeno": "David", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Eva", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Filip", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Gabriela", "kvalifikace": [], "nedostupne_dny": ["tyden1_so", "tyden1_ne", "tyden2_so", "tyden2_ne", "tyden3_so", "tyden3_ne", "tyden4_so", "tyden4_ne"], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Hana", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": [], "max_smen": null},
+    {"jmeno": "Ivan", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": ["nocni"], "max_smen": 4},
+    {"jmeno": "Jana", "kvalifikace": [], "nedostupne_dny": [], "jen_smeny": ["denni"], "max_smen": null}
+  ],
+  "pravidla": {
+    "max_smen_na_den": 1,
+    "po_nocni_ne_dalsi_denni": true,
+    "denni_smena": "denni",
+    "nocni_smena": "nocni",
+    "min_kvalifikace": [],
+    "nesmi_spolu": [],
+    "jen_spolu_s": [],
+    "ne_dve_stejne_po_sobe": [],
+    "musi_mit_jednu_z": []
+  }
+}
